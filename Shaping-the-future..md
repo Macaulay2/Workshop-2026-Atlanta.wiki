@@ -1,5 +1,5 @@
-## # Wednesday:
+## Wednesday:
 
-## # Thursday:
+## Thursday:
 
-## # Friday:
+## Friday:
