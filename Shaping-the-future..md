@@ -1,0 +1,5 @@
+Wednesday:
+
+Thursday:
+
+Friday:
