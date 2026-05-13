@@ -9,6 +9,9 @@ M2web:
 4. Make Macaulay2Web easier to find on the M2 website.
 
 
+Temporary notes that might be moved elsewhere later
+* Have a place to report ctrl-c issues.
+
 ## Thursday:
 
 ## Friday:
