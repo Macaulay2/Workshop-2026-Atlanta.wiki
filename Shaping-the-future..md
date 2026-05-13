@@ -8,6 +8,7 @@ M2web:
 3. Allow other VSCode features.  Standardise (e.g. add line numbers to editor).  The philosophy is that M2web will be the introduction to M2 for many people, particularly the less computer savvy, and it should be as easy as possible to move to VSCode from M2web.
 4. Make Macaulay2Web easier to find on the M2 website.
 
+
 ## Thursday:
 
 ## Friday:
