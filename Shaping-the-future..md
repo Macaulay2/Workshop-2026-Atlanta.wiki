@@ -1,6 +1,6 @@
-## Wednesday:
+# Wednesday
 
-Notes from interface discussion:
+## Interface discussion
 
 VSCode:
 1. The group tested the existing code.
@@ -20,10 +20,15 @@ M2web:
 4. Make Macaulay2Web easier to find on the M2 website.
 5. Give information on memory usage.
 
+## AI discussion
 
-Temporary notes that might be moved elsewhere later
-* Have a place to report ctrl-c issues.
+M2 coding assistant:
+1. Should we?
+2. Create a document with benchmarked tasks in _Macaulay2_ language; allow packages to add material
+3. 
 
-## Thursday:
 
-## Friday:
+
+# Thursday
+
+# Friday:
