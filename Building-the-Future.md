@@ -5,10 +5,10 @@ TBD
 Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks and learning topics:
 
   1. Add documentation for building from source
-  2. Create new documentation of engine routines, e.g. with doxygen
+  2. Create new documentation of engine routines and classes with doxygen
   3. Create and revise unit tests for engine routines
-  4. Using the interpreter and engine to create new functionality
-  5. Improve naming conventions for engine functions
+  4. Improve naming conventions for engine and interpreter functions
+  5. Re-organize engine files and modernize (reduce usage of "buffer.hpp" and "error.h")
 
 Documentation for all sub-directories of Macaulay2 repository (`stable` branch) was generated in an overnight autonomous Claude session and is currently being hosted [online on this webpage](https://atawfeek.com/M2/web/). This corresponds to the markdown files appearing in the draft pull request [#4307](https://github.com/Macaulay2/M2/pull/4307). The next usage of this generated documentation is to iterate over the files in the engine `/e/` and include a subset/summary/condensed portion of the Markdown for that file into its Doxygen comments at the top. This should be carefully audited.
 
