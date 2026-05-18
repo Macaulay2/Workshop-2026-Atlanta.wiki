@@ -28,6 +28,7 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
 - passagemath-macaulay2 updated to Macaulay2 1.26.05 in [passagemath/passagemath#2378](https://github.com/passagemath/passagemath/pull/2378)
 - New release currently building: https://github.com/passagemath/passagemath/releases/tag/passagemath-10.8.5.rc2
 - Draft PR to build M2 shared libraries with the cmake build system: [Macaulay2/M2#4319](https://github.com/Macaulay2/M2/pull/4319)
+- Help/advice wanted: Translate Macaulay2 tutorials to Python [passagemath/passagemath#1002](https://github.com/passagemath/passagemath/issues/1002)
 
 #### Sage Interface
 
