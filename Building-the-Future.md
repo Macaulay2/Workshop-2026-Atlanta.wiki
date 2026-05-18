@@ -19,7 +19,7 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
 #### Emacs
 - changed so that `M2` is started automatically when sending lines [#92](https://github.com/Macaulay2/M2-emacs/pull/92)
 - fixed highlighting bug in resolutions [#94](https://github.com/Macaulay2/M2-emacs/pull/94)
-- working on latex rendering [#93](https://github.com/Macaulay2/M2-emacs/pull/93)
+- first working version of automatic latex rendering [#93](https://github.com/Macaulay2/M2-emacs/pull/93), requires cleanup
 
 #### Python interface to M2
 
