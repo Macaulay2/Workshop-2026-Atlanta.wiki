@@ -10,6 +10,9 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
   4. Using the interpreter and engine to create new functionality
   5. Improve naming conventions for engine functions
 
+Documentation for all sub-directories of Macaulay2 repository (`stable` branch) was generated in an overnight autonomous Claude session and is currently being hosted [online on this webpage](https://atawfeek.com/M2/web/). This corresponds to the markdown files appearing in the draft pull request [#4307](https://github.com/Macaulay2/M2/pull/4307). The next usage of this generated documentation is to iterate over the files in the engine `/e/` and include a subset/summary/condensed portion of the Markdown for that file into its Doxygen comments at the top. This should be carefully audited.
+
+
 ### Group on Interfaces
 
 #### VS Code
