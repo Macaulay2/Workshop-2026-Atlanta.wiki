@@ -47,3 +47,4 @@ Documentation for all sub-directories of Macaulay2 repository (`stable` branch) 
 - Construct a candidate Macaulay2 website that: is modern, inviting to newcomers, emphasizes community, and is easy to update/maintain
 - Organize a Macaulay2 logo design contest
 - Develop social media activities
+- Brainstorming about newsletter, expository articles, etc.
