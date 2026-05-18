@@ -12,6 +12,10 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
 
 ### Group on Interfaces
 
+#### VS Code
+
+#### Emacs
+
 #### Python interface to M2
 
 - [passagemath-macaulay2](https://pypi.python.org/pypi/passagemath-macaulay2) updated to Macaulay2 1.26.05 in [passagemath/passagemath#2378](https://github.com/passagemath/passagemath/pull/2378)
