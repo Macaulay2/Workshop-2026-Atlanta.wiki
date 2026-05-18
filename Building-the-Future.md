@@ -34,3 +34,7 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
 
 - No work on this yet
 
+#### M2 plugin for NeoVim
+
+- The updated repository is [here](https://github.com/feynhat/macaulay2.nvim).
+- We have fixed some bugs in the REPL mechanism.
