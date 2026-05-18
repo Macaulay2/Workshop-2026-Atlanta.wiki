@@ -13,6 +13,8 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
 ### Group on Interfaces
 
 #### VS Code
+- Current vsix file can be found [here](https://github.com/Macaulay2/vscode-macaulay2/blob/master/releases/macaulay2-0.7.0.vsix). Download this, and then you can install it into your vscode by navigating to to extensions tab, clicking the three dots in the top right corner, and "installing from VSIX".
+- We are currently not attempting to write new features. All effort is instead going towards making sure the code is safe and stable.
 
 #### Emacs
 
