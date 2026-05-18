@@ -17,6 +17,9 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
 - We are currently not attempting to write new features. All effort is instead going towards making sure the code is safe and stable.
 
 #### Emacs
+- changed so that `M2` is started automatically when sending lines [#92](https://github.com/Macaulay2/M2-emacs/pull/92)
+- fixed highlighting bug in resolutions [#94](https://github.com/Macaulay2/M2-emacs/pull/94)
+- working on latex rendering [#93](https://github.com/Macaulay2/M2-emacs/pull/93)
 
 #### Python interface to M2
 
