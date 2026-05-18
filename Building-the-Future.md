@@ -38,3 +38,9 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
 
 - The updated repository is [here](https://github.com/feynhat/macaulay2.nvim).
 - We have fixed some bugs in the REPL mechanism.
+
+### Group on Public Relations
+
+- Construct a candidate Macaulay2 website that: is modern, inviting to newcomers, emphasizes community, and is easy to update/maintain
+- Organize a Macaulay2 logo design contest
+- Develop social media activities
