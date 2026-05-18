@@ -33,10 +33,6 @@ Documentation for all sub-directories of Macaulay2 repository (`stable` branch) 
 - Draft PR to build M2 shared libraries with the cmake build system: [Macaulay2/M2#4319](https://github.com/Macaulay2/M2/pull/4319)
 - Help/advice wanted: Translate Macaulay2 tutorials to Python [passagemath/passagemath#1002](https://github.com/passagemath/passagemath/issues/1002)
 
-#### Sage Interface
-
-- No work on this yet
-
 #### M2 plugin for NeoVim
 
 - The updated repository is [here](https://github.com/feynhat/macaulay2.nvim).
