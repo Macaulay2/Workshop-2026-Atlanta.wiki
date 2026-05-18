@@ -26,3 +26,6 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
 - [passagemath-macaulay2](https://pypi.python.org/pypi/passagemath-macaulay2) updated to Macaulay2 1.26.05 in [passagemath/passagemath#2378](https://github.com/passagemath/passagemath/pull/2378)
 - New release currently building: https://github.com/passagemath/passagemath/releases/tag/passagemath-10.8.5.rc2
 
+#### Sage Interface
+- No work on this yet
+
