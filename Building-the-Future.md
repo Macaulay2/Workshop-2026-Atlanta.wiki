@@ -24,6 +24,7 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
 #### Python interface to M2
 
 - [passagemath-macaulay2](https://pypi.python.org/pypi/passagemath-macaulay2) ships the [M2 interface from the Sage library](https://github.com/passagemath/passagemath/blob/main/src/sage/interfaces/macaulay2.py)
+  - In Google Colab, just use `%pip install passagemath-macaulay2`
 - passagemath-macaulay2 updated to Macaulay2 1.26.05 in [passagemath/passagemath#2378](https://github.com/passagemath/passagemath/pull/2378)
 - New release currently building: https://github.com/passagemath/passagemath/releases/tag/passagemath-10.8.5.rc2
 - Draft PR to build M2 shared libraries with the cmake build system: [Macaulay2/M2#4319](https://github.com/Macaulay2/M2/pull/4319)
