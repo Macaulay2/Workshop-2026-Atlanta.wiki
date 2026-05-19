@@ -24,6 +24,7 @@ Documentation for all sub-directories of Macaulay2 repository (`stable` branch) 
 - ~~fixed highlighting bug in resolutions [#94](https://github.com/Macaulay2/M2-emacs/pull/94)~~ (outdated, see #96)
 - first working version of automatic latex rendering [#93](https://github.com/Macaulay2/M2-emacs/pull/93), requires cleanup
 - deregistered `--` as comment delimiter in output blocks [#96](https://github.com/Macaulay2/M2-emacs/pull/96)
+- enable `m2-mode` for `.d` and `.dd` files [#97](https://github.com/Macaulay2/M2-emacs/pull/97)
 
 #### Python interface to M2
 
