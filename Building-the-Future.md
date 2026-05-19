@@ -21,8 +21,9 @@ Documentation for all sub-directories of Macaulay2 repository (`stable` branch) 
 
 #### Emacs
 - changed so that `M2` is started automatically when sending lines [#92](https://github.com/Macaulay2/M2-emacs/pull/92)
-- fixed highlighting bug in resolutions [#94](https://github.com/Macaulay2/M2-emacs/pull/94)
+- fixed highlighting bug in resolutions [#94](https://github.com/Macaulay2/M2-emacs/pull/94) (outdated, see #96)
 - first working version of automatic latex rendering [#93](https://github.com/Macaulay2/M2-emacs/pull/93), requires cleanup
+- deregistered `--` as comment delimiter in output blocks [#96](https://github.com/Macaulay2/M2-emacs/pull/96)
 
 #### Python interface to M2
 
