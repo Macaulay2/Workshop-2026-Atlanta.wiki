@@ -21,6 +21,9 @@ M2web:
 5. Give information on memory usage.
 
 ## AI discussion
+Intro:
+- [AI and M2: the future](https://macaulay2.github.io/Workshop-2026-Atlanta/AI-future-M2/slides.html) -- disclaimer: AI created these slides.
+- [Human and/or/vs. Machine](https://macaulay2.github.io/Workshop-2026-Atlanta/AI-future-M2/human-and-or-vs-machine.html) -- the first slide here explains what prompts were given to AI (for the above deck of slides); the last slides oulines possible directions of discussion.
 
 M2 coding assistant:
 1. Should we?
