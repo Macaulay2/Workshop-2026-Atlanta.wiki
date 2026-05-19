@@ -45,3 +45,16 @@ Documentation for all sub-directories of Macaulay2 repository (`stable` branch) 
 - Organize a Macaulay2 logo design contest
 - Develop social media activities
 - Brainstorming about newsletter, expository articles, etc.
+
+### Group on Packages
+
+- Package Contribution Pull Request Template (feedback requested)
+- Contributing and Maintaining Packages Policy (feedback requested)
+- Updates to the following documents:
+    - Package template
+    - "How to write your first package"
+    - Package "Best Practices" (1-2 pages)
+    - Package Style Guide
+- Dependency Analysis
+    - Help identify packages needing maintainers
+    - Determine tags for packages for forming hierarchies
