@@ -73,7 +73,6 @@ Analysis of code base
 - Handling imperfect packages: how to merge and consolidate packages; create explicit list; if there is a maintainer, then send bug reports, new functionality requested, and issues reports directly to maintainer; if there is no maintainer, then the package gets labelled as orphaned and needs a foster parent; eliminate multiple sources of truth
 - Management: shift responsibilities from a small group of core developers to the large community of users; build documentation independently (see documentation without all *Macaulay2*); special packages endorsed by developers versus community package not included with distribution, need much better ```needsPackage``` that allows for links
 
-
 ***
 
 # Thursday
@@ -85,12 +84,26 @@ Analysis of code base
 ## *Macaulay2* engine and core (13:30–14:30)
 
 ## Community (15:00–17:00)
+- Increasing the number of people who use *Macaulay2*, come to workshops, write packages, participate in internals meetings, write engine code
+- Is the *Google* group working?
+- Is *Zulip* working?
+- Increase number of workshops organized outside of the United States of America
+- More online workshops?
+- Involvement in *Google* Summer Code and Github Education
+- Greater recognition of various levels of contributors to *Macaulay2*
+- Support of using *Macaulay2* in classes/teaching
+- Hosting regular office hours?
 
 ***
 
 # Friday
 
 ## Collaborating with other software projects (09:00–10:15)
+
+- *Julia*: how to call *Macaulay2* of a Gröbner basis; similar to *SAGE* (string to M2); JSON of math (MRDI); need to send request (JSON-RPC).
+- *GAP*: wishlist (permutation groups, matrix, finitely presented, enumerating orbits for group actions); types in *Macaulay2*; best way to interface; character theory; Galois action on number fields; PARI/GP; Lie groups/algebra; cyclotomic fields
+- *SAGE* math cells / *Macaulay2* lite: Mathematica user with large polynomial system that does not to learn *Macaulay2*; website with easy instructions; lightweight *Macaulay2* binary
+- *Package*: guidelines in line with existing philosophy; through an interface wrapper; justify run commands in pull request; guidance for citations; verbosity?
 
 ## Tutorials, writing, and other communications (10:45–12:00)
 
