@@ -72,10 +72,11 @@ Other helpful links made:
 **Other Members:** Michael Brown, Joel Dodge, Griffin Edwards, Kisun Lee
 
 #### What we did this week:
-* Ayah began an overhaul of the front page of the documentation and added missing examples to many doc nodes across packages
-* David & Joel added missing documentation for many of the algebra packages
-* Kisun added a new tutorial for Numerical Algebraic Geometers; updated missing documentation across the NAG packages; and began writing a guide for debugging/error handling for users with little CS background
-* Michael Brown began a new mathematical tutorial showcasing several homological algebra packages.
+* Began an overhaul of the front page of the documentation and added missing examples to many doc nodes across packages
+* Moved tutorials to a new "Tutorials" package
+* Added missing documentation for many of the algebra packages
+* Added a new tutorial for Numerical Algebraic Geometers; updated missing documentation across the NAG packages; and began writing a guide for debugging/error handling for users with little CS background
+* Began a new mathematical tutorial showcasing several homological algebra packages.
 
 #### Future goals/questions to tackle:
 * Continue front page overhaul
