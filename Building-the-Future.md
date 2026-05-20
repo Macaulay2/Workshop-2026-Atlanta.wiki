@@ -15,7 +15,7 @@ Documentation for all sub-directories of Macaulay2 repository (`stable` branch) 
 Other helpful links made:
 * [Macaulay2 Internals](http://atawfeek.com/M2-engine/web/)
 * [Macaulay2 Engine Visual](https://atawfeek.com/M2-engine/engine/)
-* [Macaulay2 Engine Doxygen](https://atawfeek.com/M2-docs/)
+* [Macaulay2 Engine Doxygen](https://atawfeek.com/M2-engine/docs/)
 
 
 ### Group on Interfaces
