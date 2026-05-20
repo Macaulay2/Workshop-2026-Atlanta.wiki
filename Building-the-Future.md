@@ -72,6 +72,7 @@ Other helpful links made:
 **Other Members:** Michael Brown, Joel Dodge, Griffin Edwards, Kisun Lee
 
 Many tasks for updating the documentation can be found on this project board: https://github.com/users/aalmousa/projects/2
+
 We worked on Ayah's fork of M2 on the doc-updates branch: https://github.com/aalmousa/M2/commits/doc-updates/
 
 
