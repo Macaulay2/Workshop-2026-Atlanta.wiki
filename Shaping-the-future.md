@@ -1,0 +1,92 @@
+# Wednesday
+
+## Interface discussion (09:30–10:15)
+
+VSCode:
+1. The group tested the existing code.
+2. Want more control over input to...
+3. See the Zulip site for more info/desires.
+
+Jupyter:
+1. Check if the slide mode works.
+2. Better interrupting calculations.
+3. Graphics
+4. Progress bars (tqdm)
+
+M2web: 
+1. Make it as easy as possible for a sysadmin to install a local version of Macaulay2Web for logged in users (easier to convince them to allow from a security perspective). https://github.com/pzinn/Macaulay2Web
+2. Make it easier/more obvious how to upload updates to packages.
+3. Allow other VSCode features.  Standardise (e.g. add line numbers to editor).  The philosophy is that M2web will be the introduction to M2 for many people, particularly the less computer savvy, and it should be as easy as possible to move to VSCode from M2web.
+4. Make Macaulay2Web easier to find on the M2 website.
+5. Give information on memory usage.
+
+## AI discussion (10:45–12:00)
+Intro:
+- [AI and M2: the future](https://macaulay2.github.io/Workshop-2026-Atlanta/AI-future-M2/slides.html) -- disclaimer: AI created these slides.
+- [Human and/or/vs. Machine](https://macaulay2.github.io/Workshop-2026-Atlanta/AI-future-M2/human-and-or-vs-machine.html) -- the first slide here explains what prompts were given to AI (for the above deck of slides); the last slides oulines possible directions of discussion.
+
+M2 coding assistant:
+- Should we?
+- Create a document with benchmarked tasks in _Macaulay2_ language; allow packages to add material
+- Create independence of paid A.I. models
+- Use *all* data available via M2web?
+- A.I. like markdown more than html?
+
+A.I. usage policies:
+- list of topics around governance
+- standards for pull requests, package contributions, attribution, A.I. disclosure
+- collect best practices
+- ethics
+- handling increased volume
+
+Educational effort
+- What can be safely/effectively delegated to A.I.? 
+- Want understanding rather than answers?
+- 
+
+## Brainstorming session (13:30–14:30)
+
+1. Tutorials and style writing guides: how to present, expected output of packages, textbooks,...
+2. Preview of next week
+3. Engine/Core *Macaulay2* topics: data structures, cloud, parallel, etc.
+4. Communicating algorithms: design choices, references, explaining engine/core *Macaulay2*, depth of explanation?
+5. Package ecosystem: expectations, responsibilities & maintenance, reviewing pull request guidelines
+6. D-language and interpreter: remove and replace D-language, speed, maintenance costs
+7. A.I.: see this morning, assessing packages
+8. Verifiable/Certified code: provenance system, knowledge graphs
+9. Community development: types of workshops, locations, recruitment, maintaining websites, reviewing pull requests, news letter
+
+## Packages (15:00–17:00)
+
+- Introductory guides for writing package (webpage + wiki)
+- Hierarchy of packages: add small timeline of changes; version/date; dependences; convert stars to pages and add link; size, curated lists?; need better description for many packages 
+- Policies: what are the technical demands/requirements on package; best practices and policies; licenses; each package will have **a** maintainer; each package will have an A.I. use disclosure; packages need to have an explicit open source license;
+- Handling imperfect packages: how to merge and consolidate packages; create explicit list; if there is a maintainer, then send bug reports, new functionality requested, and issues reports directly to maintainer; if there is no maintainer, then the package gets labelled as orphaned and needs a foster parent; eliminate multiple sources of truth
+- Management: shift responsibilities from a small group of core developers to the large community of users; build documentation independently (see documentation without all *Macaulay2*); special packages endorsed by developers versus community package not included with distribution, need much better ```needsPackage``` that allows for links
+
+
+***
+
+# Thursday
+
+## A.I. policies and best practices (09:00–10:30)
+
+## Colloquium by Michael Stillman (11:00–12:00)
+
+## *Macaulay2* engine and core (13:30–14:30)
+
+## Community (15:00–17:00)
+
+***
+
+# Friday
+
+## Collaborating with other software projects (09:00–10:15)
+
+## Tutorials, writing, and other communications (10:45–12:00)
+
+## Preview of *Building the Future of Macaulay2* (13:30–14:30)
+
+## Long term goals and plans (15:00–16:00)
+
+## Governance (16:00–17:00)
