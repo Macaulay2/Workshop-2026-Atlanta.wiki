@@ -72,6 +72,12 @@ Other Members: Michael Brown, Joel Dodge, Griffin Edwards, Kisun Lee
 
 What we did this week:
 
-Future goals:
+Future goals/questions to tackle:
 * Continue front page overhaul
-  - test
+  - "First session" should be short, assume little background, and be user friendly
+  - "Using the Macaulay2 language" should have tutorials/guides focused on manipulating basic data types with little math OR computer science background
+  - "Doing Mathematics" Tutorials should indicate clearly what the mathematical prerequisites are and what field they are targeting
+  - "Developer's Corner" should have more thorough guides for using the debugger, handling errors, and contributing to M2
+* Allow ability to use Markdown for writing documentation (would this replace SimpleDoc? Or would there be a helper to convert from Markdown to SimpleDoc?)
+* Many packages need their Keywords updated.
+* 
