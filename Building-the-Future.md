@@ -10,13 +10,6 @@ Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks an
   4. Improve naming conventions for engine and interpreter functions
   5. Re-organize engine files and modernize (reduce usage of "buffer.hpp" and "error.h")
 
-Documentation for all sub-directories of Macaulay2 repository (`stable` branch) was generated in an overnight autonomous Claude session and is currently being hosted [online on this webpage](https://atawfeek.com/M2/web/). This corresponds to the markdown files appearing in the draft pull request [#4307](https://github.com/Macaulay2/M2/pull/4307). The next usage of this generated documentation is to iterate over the files in the engine `/e/` and include a subset/summary/condensed portion of the Markdown for that file into its Doxygen comments at the top. This should be carefully audited.
-
-Other helpful links made:
-* [Macaulay2 Internals](http://atawfeek.com/M2-engine/web/)
-* [Macaulay2 Engine Visual](https://atawfeek.com/M2-engine/engine/)
-* [Macaulay2 Engine Doxygen](https://atawfeek.com/M2-engine/docs/)
-
 Overview of Macaulay2 engine AI-generated documentation status:
 
 The majority of this content exists on the [M2-engine](https://github.com/andrew-tawfeek/M2-engine/) repository. To be more detailed, in this repository there exist three notable branches:
