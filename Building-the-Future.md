@@ -76,7 +76,8 @@ Other helpful links made:
 * Moved tutorials to a new "Tutorials" package
 * Added missing documentation for many of the algebra packages
 * Added a new tutorial for Numerical Algebraic Geometers; updated missing documentation across the NAG packages; and began writing a guide for debugging/error handling for users with little CS background
-* Began a new mathematical tutorial showcasing several homological algebra packages.
+* Began a new mathematical tutorial showcasing several homological algebra packages
+* Began consolidating RandomObjects / RandomCurves packages into one
 
 #### Future goals/questions to tackle:
 * Continue front page overhaul
