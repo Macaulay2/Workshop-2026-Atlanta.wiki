@@ -17,6 +17,31 @@ Other helpful links made:
 * [Macaulay2 Engine Visual](https://atawfeek.com/M2-engine/engine/)
 * [Macaulay2 Engine Doxygen](https://atawfeek.com/M2-engine/docs/)
 
+Overview of Macaulay2 engine AI-generated documentation status:
+
+The majority of this content exists on the [M2-engine](https://github.com/andrew-tawfeek/M2-engine/) repository. To be more detailed, in this repository there exist three notable branches:
+
+1. **[stable](https://github.com/andrew-tawfeek/M2-engine/tree/stable)** branch
+*This corresponds to [PR #4307](https://github.com/Macaulay2/M2/pull/4307) into Macaulay2:development.*
+
+This generated a Markdown file for every directory (named `README.md`) and every file, within its containing directory (named `file-FILENAME.md`). There are 618 markdown files in total. The top-level `README.md` serves as a table of contents for the rest of the markdowns.
+
+2. **[web](https://github.com/andrew-tawfeek/M2-engine/tree/web)** branch
+*This does not have an associated PR.*
+
+This is a check-out from the stable branch (and notably therefore *has all the markdown files*). On this branch, there are two top-level folders that now exist:
+- `/web/`: this contains the HTML/JS for serving the markdown-navigation webpage
+- `/docs/`: this contains the generated-Doxygen HTML from the **doxygen** branch (#3 below) -- notably the C++ comments that generate this documentation *do not exist on the *web* branch*.
+Both items above (the `/web/` and `/docs/` webpages) are being live-hosted for everyone to view currently through my GitHub pages, so they can be accessed anytime here:
+http://atawfeek.com/M2-engine/web/
+https://atawfeek.com/M2-engine/docs/
+
+
+3. **[doxygen](https://github.com/andrew-tawfeek/M2-engine/tree/doxygen)** branch
+*This corresponds to [PR #4337](https://github.com/Macaulay2/M2/pull/4337) into Macaulay2:development.*
+
+This branch *does not have any Markdown files*.  It also does not have the `/web/` and `/docs/` directories. This branch only has comments throughout the C++ code that describe the file -- with the sole purpose of having an "AI-generated description" at the bottom of every file in a Doxygen compilation. Scroll to the bottom of [this page](https://atawfeek.com/M2-engine/docs/aring-_c_c_8hpp.html) for `aring-CC.hpp` for an example.
+
 
 ### Group on Interfaces
 
