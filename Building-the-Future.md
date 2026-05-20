@@ -74,4 +74,4 @@ What we did this week:
 
 Future goals:
 * Continue front page overhaul
-- test
+  - test
