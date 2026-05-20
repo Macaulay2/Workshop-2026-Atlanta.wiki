@@ -86,3 +86,4 @@ Other helpful links made:
 * Allow ability to use Markdown for writing documentation (would this replace SimpleDoc? Or would there be a helper to convert from Markdown to SimpleDoc?)
 * Many packages need their Keywords updated.
 * Updating the documentation in the Core is a huge pain. How to make this process easier for the average user?
+* Make a DocumentationAudit package mimicking the TestAudit package produced by the test group for diagnosing missing documentation.
