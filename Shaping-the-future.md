@@ -42,7 +42,16 @@ A.I. usage policies:
 Educational effort
 - What can be safely/effectively delegated to A.I.? 
 - Want understanding rather than answers?
-- 
+- Student presentations rather than just answers.
+- Develop an appreciation for code and algorithms.
+- Need more high-quality introductory material.
+
+Analysis of code base
+- Illustrated use of A.I. in build process
+- Created dependence graphs for packages
+- Profiling code
+- Creating/simplifying documentation?
+- Find mathematical issues?
 
 ## Brainstorming session (13:30–14:30)
 
