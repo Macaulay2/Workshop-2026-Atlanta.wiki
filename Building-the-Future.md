@@ -67,8 +67,9 @@ Other helpful links made:
 
 
 ### Group on Documentation
-Leaders: Ayah Almousa and David Eisenbud
-Other Members: Michael Brown, Joel Dodge, Griffin Edwards, Kisun Lee
+**Leaders:** Ayah Almousa and David Eisenbud
+
+**Other Members:** Michael Brown, Joel Dodge, Griffin Edwards, Kisun Lee
 
 #### What we did this week:
 * Ayah began an overhaul of the front page of the documentation and added missing examples to many doc nodes across packages
