@@ -64,3 +64,14 @@ Other helpful links made:
 - Dependency Analysis
     - Help identify packages needing maintainers
     - Determine tags for packages for forming hierarchies
+
+
+### Group on Documentation
+Leaders: Ayah Almousa and David Eisenbud
+Other Members: Michael Brown, Joel Dodge, Griffin Edwards, Kisun Lee
+
+What we did this week:
+
+Future goals:
+* Continue front page overhaul
+** test
