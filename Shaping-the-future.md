@@ -82,6 +82,13 @@ Analysis of code base
 ## Colloquium by Michael Stillman (11:00–12:00)
 
 ## *Macaulay2* engine and core (13:30–14:30)
+- parallel apply: is always slower that apply (this is a bug!)
+- parallel race: the killing processes need improvement
+- mutex: memory management for parallel processes needs improvement
+- Working on a cluster: setup varies wildly; expect to build from source; "containerizing"; package managers, adding checkpoints
+- ```genericMatrix``` should be row major rather than column major
+- better operations at top level: $O(1)$ list operations (see active pull request); have "HashTable" maintain order; linked list data type; lazy evaluation as the standard; documentation should clarify when to use which data type; documentation should clarify its target audience (there are multiple different audience).
+- debugger adaptor protocol (DAP): click to add break points; step through code; stack trace
 
 ## Community (15:00–17:00)
 - Increasing the number of people who use *Macaulay2*, come to workshops, write packages, participate in internals meetings, write engine code
@@ -107,8 +114,42 @@ Analysis of code base
 
 ## Tutorials, writing, and other communications (10:45–12:00)
 
+- How should tutorials be included in basic documentation?
+- Other locations for tutorials: M2web is a possibility; move to wiki?
+- Multiple sources of truth is a significant issue
+- Review how new users see *Macaulay2*: need multiple pathways (see Lean game); learn M2; need more local updates information; videos; *Tic Tok*
+- phone/iPad/friendly style
+- repository for teaching related materials
+- showcase of examples
+- regular *Macaulay2* seminar: online, how often?
+- what are the target audiences for *Macaulay2*?
+- technical book(s) on *Macaulay2*
+- book for newer users
+- collection of more advanced style guides?
+- editor for a/the wiki
+
 ## Preview of *Building the Future of Macaulay2* (13:30–14:30)
+- standup meeting: focus on team goals for the second part of the conference 
 
 ## Long term goals and plans (15:00–16:00)
+- have a prioritize list of things to change in C/C++ engine; make the code base understandable to a larger number of people
+- mechanism for delegating software tasks
+- identifying key weaknesses: eliminating the d-language
+- leadership team with clear duties and processes for continuity (point system?)
+- better resources in terms of tutorials, documentation, books, ...
+- verify algorithms in *Macaulay2*
+- mentorship structure
+- group actions, working over $\overline{\mathbb{Q}}$ and $\overline{\mathbb{F}_{p}}$, Lie algebras, noncommutative rings (associative algebras, Gröbner algebras), finitely presented algebra/groups, real algebraic geometry, sparse computations
+- centralize and optimize the Gröbner engine
+- low memory algorithms
+- parallelization
+- get more people paid for working on *Macaulay2*
+- donation mechanism
+- regular news letter
+- expository articles in various "natural" places
 
 ## Governance (16:00–17:00)
+- overview of existing leadership positions, responsibilities, etc.
+- concrete suggestions for new positions
+
+***
