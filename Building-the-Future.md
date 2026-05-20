@@ -85,6 +85,7 @@ We worked on Ayah's fork of M2 on the doc-updates branch: https://github.com/aal
 * Began consolidating RandomObjects / RandomCurves packages into one
 
 #### Future goals/questions to tackle:
+* Continue chipping away at issues on the M2 refresh project
 * Continue front page overhaul
   - "First session" should be short, assume little background, and be user friendly
   - "Using the Macaulay2 language" should have tutorials/guides focused on manipulating basic data types with little math OR computer science background
