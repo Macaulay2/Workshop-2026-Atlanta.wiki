@@ -70,14 +70,18 @@ Other helpful links made:
 Leaders: Ayah Almousa and David Eisenbud
 Other Members: Michael Brown, Joel Dodge, Griffin Edwards, Kisun Lee
 
-What we did this week:
+#### What we did this week:
+* Ayah began an overhaul of the front page of the documentation and added missing examples to many doc nodes across packages
+* David & Joel added missing documentation for many of the algebra packages
+* Kisun added a new tutorial for Numerical Algebraic Geometers; updated missing documentation across the NAG packages; and began writing a guide for debugging/error handling for users with little CS background
+* Michael Brown began a new mathematical tutorial showcasing several homological algebra packages.
 
-Future goals/questions to tackle:
+#### Future goals/questions to tackle:
 * Continue front page overhaul
   - "First session" should be short, assume little background, and be user friendly
   - "Using the Macaulay2 language" should have tutorials/guides focused on manipulating basic data types with little math OR computer science background
   - "Doing Mathematics" Tutorials should indicate clearly what the mathematical prerequisites are and what field they are targeting
-  - "Developer's Corner" should have more thorough guides for using the debugger, handling errors, and contributing to M2
+  - "Developer's Corner" should have more thorough and up to date guides for using the debugger, handling errors, and contributing to M2 for mathematicians with little CS knowledge
 * Allow ability to use Markdown for writing documentation (would this replace SimpleDoc? Or would there be a helper to convert from Markdown to SimpleDoc?)
 * Many packages need their Keywords updated.
-* 
+* Updating the documentation in the Core is a huge pain. How to make this process easier for the average user?
