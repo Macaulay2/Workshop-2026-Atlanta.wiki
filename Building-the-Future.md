@@ -62,6 +62,7 @@ This branch *does not have any Markdown files*.  It also does not have the `/web
 
 - The updated repository is [here](https://github.com/feynhat/macaulay2.nvim).
 - We have fixed some bugs in the REPL mechanism.
+- We have added syntax highlighting in the REPL window.
 
 ### Group on Public Relations
 
