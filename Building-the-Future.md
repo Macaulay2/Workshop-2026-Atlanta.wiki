@@ -71,18 +71,51 @@ This branch *does not have any Markdown files*.  It also does not have the `/web
 - Develop social media activities
 - Brainstorming about newsletter, expository articles, etc.
 
-### Group on Packages
+# Packages Group Summary
+**Sean Grate**, **Diane Maclagan**, *Kalina Mincheva*, *Frank-Olaf Schreyer*
 
-- Package Contribution Pull Request Template (feedback requested)
-- Contributing and Maintaining Packages Policy (feedback requested)
-- Updates to the following documents:
-    - Package template
-    - "How to write your first package"
-    - Package "Best Practices" (1-2 pages)
-    - Package Style Guide
-- Dependency Analysis
-    - Help identify packages needing maintainers
-    - Determine tags for packages for forming hierarchies
+## Writing the Package
+- Refreshed "Writing your first package"
+- New fields in the package template
+    - `Maintainer` moved out of `Authors`
+    - `Orcid` added to `Authors`
+    - Added `Abstract`, `MSC`, `Areas` (think: "Numerical Algebraic Geometry"), `Keywords` (think: arXiv keywords)
+    - Changed the order of the fields displayed in the documentation
+- Best practices for writing packages
+    - Organization of methods, documentation, tests
+    - Interfacing
+    - Code quality and style
+    - Guidance on constructing tests (see Testing group)
+
+## Contributing and Maintenance
+- New Package Pull Request Template (based on [Jay's](https://github.com/Macaulay2/M2/pull/4306))
+    - "Pre-Flight Checklist"
+    - AI Use Disclosure
+    - License
+- Policy for contributing and maintaining packages
+    - Details how to contribute to existing packages
+    - Procedures for orphaning packages
+- Identified candidate maintainers as well as candidate orphaned packages
+    - Special cases? `Matroids`, `Polyhedra`, ???
+
+## Coming Soon
+- Pull requests
+    - New Package Pull Request Template
+    - `newPackage` options (fields like `Maintainer`)
+- Macaulay2 Package Browser
+- AI Use Policy draft (see Diane Maclagan)
+
+
+## Topics to Consider in the Future
+- Timeline for updating existing packages to comply with new standards and practices
+- Consolidating and splitting packages
+    - Candidates? (see Sean Grate)
+- Deprecating packages
+    - Warnings to the user?
+    - Standard timeline (e.g., one year)?
+- How to incorporate community or external packages
+    - `getPackage "someURL"`
+    - Should they be viewable with some option in the Macaulay2 Package Browser?
 
 
 ### Group on Documentation
