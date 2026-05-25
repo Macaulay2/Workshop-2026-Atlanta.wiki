@@ -1,6 +1,6 @@
 TBD
 
-### Group on C++ Refactoring
+# Group on C++ Refactoring
 
 Working off of [this repo](https://github.com/MichaelABurr/M2). Current tasks and learning topics:
 
@@ -36,7 +36,7 @@ https://atawfeek.com/M2-engine/docs/
 This branch *does not have any Markdown files*.  It also does not have the `/web/` and `/docs/` directories. This branch only has comments throughout the C++ code that describe the file -- with the sole purpose of having an "AI-generated description" at the bottom of every file in a Doxygen compilation. Scroll to the bottom of [this page](https://atawfeek.com/M2-engine/docs/aring-_c_c_8hpp.html) for `aring-CC.hpp` for an example.
 
 
-### Group on Interfaces
+# Group on Interfaces
 
 #### VS Code
 - Current vsix file can be found [here](https://github.com/Macaulay2/vscode-macaulay2/blob/master/releases/macaulay2-0.7.0.vsix). Download this, and then you can install it into your vscode by navigating to to extensions tab, clicking the three dots in the top right corner, and "installing from VSIX".
@@ -64,7 +64,7 @@ This branch *does not have any Markdown files*.  It also does not have the `/web
 - We have fixed some bugs in the REPL mechanism.
 - We have added syntax highlighting in the REPL window.
 
-### Group on Public Relations
+# Group on Public Relations
 
 - Construct a candidate Macaulay2 website that: is modern, inviting to newcomers, emphasizes community, and is easy to update/maintain
 - Organize a Macaulay2 logo design contest
@@ -118,7 +118,7 @@ This branch *does not have any Markdown files*.  It also does not have the `/web
     - Should they be viewable with some option in the Macaulay2 Package Browser?
 
 
-### Group on Documentation
+# Group on Documentation
 **Leaders:** Ayah Almousa and David Eisenbud
 
 **Other Members:** Michael Brown, Joel Dodge, Griffin Edwards, Kisun Lee
